@@ -1,0 +1,304 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(221, 221, 221);
+    line-height: 1.6;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+header{
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,.1);
+    height: 130px;
+}
+.navbar{
+    display: block;
+    block-size: 100px;
+    padding: 15px;
+}
+.navbar h1{
+    text-align: left;
+    margin-bottom: 10px;
+}
+.navbar ul{
+    display: grid;
+    grid-template-columns: 2fr 2fr 2fr;
+    justify-items: end;
+    gap: 10px;
+}
+.navbar li{
+    list-style: none;
+    padding: 10px 30px;
+    text-align: center;
+}
+.navbar li:hover{
+    background-color: rgb(243, 243, 243);
+    border-radius: 10px;
+}
+
+
+
+form{
+    border: 1px solid rgb(190, 190, 190);
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+form p{
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    margin: 0.8rem 0;
+}
+form label{
+    width: 100%;
+}
+fieldset{
+    border: 1px solid rgb(180, 180, 180);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+legend{
+    font-weight: bold;
+    padding: 0 10px;
+}
+label{
+    font-weight: bold;
+}
+input, select, textarea{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid rgb(180, 180, 180);
+    border-radius: 5px;
+}
+select{
+    cursor: pointer;
+}
+option{
+    background-color: white;
+}
+#enviar, button{
+    background-color: rgb(3, 2, 19);
+    color: white;
+}
+#enviar:hover, button:hover{
+    background-color: rgb(2, 2, 10);
+}
+
+
+.formulario{
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 20px;
+}
+.formulario form{
+    width: 100%;
+}
+.formulario div{
+    text-align: center;
+    margin-bottom: 10px;
+}
+.formulario p{
+    margin-bottom: 10px;
+}
+.entre-contato{
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.contato{
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 30px;
+    max-width: 1500px;
+    margin: 30px auto;
+    padding: 20px;
+    align-items: start;
+}
+.sidebar-contato{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.info-contato, .horarios{
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 5px rgba(0,0,0,.1);
+}
+.info-contato{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.info-contato h2, .horarios h2{
+    margin-bottom: 15px;
+}
+.info-contato h3{
+    margin-top: 15px;
+}
+.info-contato p, .horarios p{
+    margin-bottom: 8px;
+}
+
+
+.hero{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    color: white;
+    min-height: 500px;
+    justify-content: center;
+}
+.hero figure img{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    display: block;
+}
+.hero::before{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 500px;
+    background: rgba(0,0,0,.5);
+    z-index: 0;
+}
+
+
+.conteudo{
+    position: relative;
+    z-index: 1;
+    margin-top: 50px;
+    font-size: 1.3rem;
+    max-width: 700px;
+}
+.conteudo h1{
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+.conteudo p{
+    margin-bottom: 25px;
+}
+.conteudo a{
+    color: white;
+    background-color: rgb(3, 2, 19);
+    border-radius: 10px;
+    padding: 12px 20px;
+    display: inline-block;
+}
+.conteudo a:hover{
+    background-color: rgb(2, 2, 10);
+}
+
+.pq-comprar{
+    padding: 60px 20px;
+    text-align: center;
+}
+.pq-comprar h2{
+    margin-bottom: 30px;
+}
+.motivo{
+    display: inline-block;
+    width: 300px;
+    background-color: white;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 5px rgba(0,0,0,.1);
+}
+.motivo h3{
+    margin-bottom: 10px;
+}
+
+.jogos{
+    padding: 60px 20px;
+    text-align: center;
+}.jogos h2{
+    margin-bottom: 30px;
+}
+.jogo{
+    display: inline-block;
+    width: 320px;
+    background-color: white;
+    border: 1px solid rgb(3, 2, 19);
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 15px;
+    padding-bottom: 20px;
+    text-align: justify;
+}
+.jogo figure img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+.jogo h3, .jogo span, .jogo p, .jogo a{
+    margin-left: 30px;
+}
+.jogo span{
+    display: block;
+    margin-bottom: 5px;
+}
+.jogo p{
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+.jogo a{
+    background-color: rgb(3, 2, 19);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+.jogo a:hover{
+    background-color: rgb(2, 2, 10);
+}
+
+.compre{
+    background-color: rgb(3, 2, 19);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+.compre h2{
+    margin-bottom: 15px;
+}
+.compre p{
+    margin-bottom: 20px;
+}
+.compre a{
+    background-color: white;
+    color: rgb(3, 2, 19);
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+
+
+footer{
+    background-color: white;
+    color: black;
+    text-align: center;
+    padding: 30px;
+    margin-top: 40px;
+}
+footer a{
+    color: black;
+}
+footer div{
+    margin: 10px 0;
+}

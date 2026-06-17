@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comprar Ingressos</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <h1>Copa do Mundo 2026</h1>
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="../pages/comprarIngressos.html">Comprar Ingressos</a></li>
+                <li><a href="../pages/contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="formulario">
+            <div>
+                <h1>Comprar Ingressos</h1>
+                <p>Preencha o formulário abaixo para garantir seu ingresso</p>
+            </div>
+            <form action="">
+                <fieldset id="dados_user">
+                    <legend>Dados Pessoais</legend>
+                    <p><label for="nome">Nome Completo</label></p>
+                    <input type="text" name="nome" id="nome" placeholder="Digite seu nome completo">
+
+                    <p><label for="email">E-mail</label></p>
+                    <input type="email" name="email" id="email" placeholder="seu@email.com">
+
+                    <p><label for="tel">Telefone</label></p>
+                    <input type="tel" name="tel" id="tel" placeholder="(11) 99999-9999">
+                </fieldset>
+
+                <fieldset id="selcao-jogo">
+                    <legend>Seleção de Ingressos</legend>
+                    <p><label for="selecione-jogo"> Selecione o Jogo</label></p>
+                        <select name="selecione-jogo" id="selecione-jogo">
+                            <option value=""selected="true">Escolha o jogo</option>
+                            <option value="">Brasil vs Argentina - 15/07</option>
+                            <option value="">Espanha vs Alemanha - 18/07/2026 - Mineirão</option>
+                            <option value="">França vs Inglaterra - 22/07/2026 - Arena Corinthians</option>
+                            <option value="">Portugal vs Holanda - 25/07/2026 - Arena Fonte Nova</option>
+                            <option value="">Itália vs Uruguai - 28/07/2026 - Estádio Beira-Rio</option>
+                        </select>
+
+                    <p><label for="tipo-ingresso">Tipo de ingresso</label></p>
+                        <select name="tipo-ingresso" id="tipo-ingresso">
+                            <option value="" selected="true">Escolha o Tipo</option>
+                            <option value="">VIP - R$ 850,00</option>
+                            <option value="">Premium - R$ 550,00</option>
+                            <option value="">Standard - R$ 350,00</option>
+                            <option value="">Econômica</option>
+                        </select>
+
+                    <label for="quantidade">Quantidade</label>
+                        <select name="quantidade" id="quantidade">
+                            <option value="" selected="true">1 ingresso</option>
+                            <option value="">2 ingresso</option>
+                            <option value="">3 ingresso</option>
+                            <option value="">4 ingresso</option>
+                            <option value="">5 ingresso</option>
+                            <option value="">6 ingresso</option>
+                        </select>
+                </fieldset>
+
+                <fieldset id="forma-pagamento">
+                    <legend>Forma de Pagamento</legend>
+                    <p><label for="pagamento">Seleicione a forma de pagamento</label>
+                    <select name="pagamento" id="pagamento">
+                        <option value="">Cartão de Crédito</option>
+                        <option value="">Cartão de Débito</option>
+                        <option value="">PIX</option>
+                        <option value="">Boleto Bancário</option>
+                    </select></p>
+
+                    <p>Total: R$</p>
+                </fieldset>
+                <p><input type="checkbox"> Eu aceito os termos e condições de compra e confirmo que todas as informações fornecidas são verdadeiras</p>
+
+                <input type="submit" name="enviar" id="enviar" value="Finalizar Compra">
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div>
+            <h3>Copa do Mundo 2026</h3>
+        </div>
+        <div>
+            <p>&copy Copa do Mundo. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
